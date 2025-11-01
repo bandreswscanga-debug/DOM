@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeonVerse — Portal Gamer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0f172a] text-gray-100 font-sans transition-colors duration-500">
+
+  <!-- NAVBAR -->
+  <header class="fixed w-full top-0 z-50 bg-[#1e293b]/80 backdrop-blur-md shadow-lg">
+    <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-[#06b6d4] tracking-wide">💠 NeonVerse</h1>
+
+      <ul class="hidden md:flex gap-6 font-medium">
+        <li><a href="#inicio" class="hover:text-[#06b6d4] transition">Inicio</a></li>
+        <li><a href="#juegos" class="hover:text-[#06b6d4] transition">Juegos</a></li>
+        <li><a href="#novedades" class="hover:text-[#06b6d4] transition">Novedades</a></li>
+        <li><a href="#contacto" class="hover:text-[#06b6d4] transition">Contacto</a></li>
+      </ul>
+
+      <button id="modoOscuro" class="px-3 py-1 bg-[#06b6d4] text-black font-bold rounded-md hover:bg-[#0ea5e9] transition">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('img/portada.jpg');"></div>
+    <div class="absolute inset-0 bg-black/70"></div>
+    <div class="relative z-10 max-w-2xl px-4">
+      <h2 class="text-6xl font-extrabold text-[#06b6d4] drop-shadow-lg">Bienvenido a NeonVerse</h2>
+      <p class="mt-4 text-gray-300 text-lg">
+        Sumérgete en un universo de videojuegos, tecnología y adrenalina pura.
+      </p>
+      <a href="#juegos" class="mt-8 inline-block bg-[#9333ea] px-10 py-3 rounded-full hover:bg-[#7e22ce] text-lg font-semibold transition">
+        Explorar juegos
+      </a>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DINÁMICO -->
+  <section id="juegos" class="max-w-7xl mx-auto py-20 px-6">
+    <h2 class="text-4xl font-bold text-center mb-10 text-[#06b6d4]">🔥 Catálogo Interactivo</h2>
+    <div id="listaJuegos" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+  </section>
+
+  <!-- NOVEDADES (Diseño alternado) -->
+  <section id="novedades" class="bg-[#1e293b] py-20 px-6 text-center">
+    <h2 class="text-4xl font-bold text-[#9333ea] mb-10">🚀 Próximos Estrenos</h2>
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+      <div class="p-6 rounded-lg bg-[#0f172a] hover:bg-[#162447] transition shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2 text-[#06b6d4]">Eclipse Protocol</h3>
+        <p class="text-gray-400">Un shooter futurista con realismo extremo y narrativa profunda.</p>
+      </div>
+      <div class="p-6 rounded-lg bg-[#0f172a] hover:bg-[#162447] transition shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2 text-[#06b6d4]">ChronoVerse</h3>
+        <p class="text-gray-400">Explora universos paralelos y manipula el tiempo a tu favor.</p>
+      </div>
+      <div class="p-6 rounded-lg bg-[#0f172a] hover:bg-[#162447] transition shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2 text-[#06b6d4]">Neon Drift</h3>
+        <p class="text-gray-400">Carreras imposibles, luces neón y música electrónica intensa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="bg-[#0f172a] py-16 px-6">
+    <h2 class="text-3xl font-bold text-center mb-8 text-[#9333ea]">📩 Contáctanos</h2>
+    <form id="formulario" class="max-w-2xl mx-auto bg-[#1e293b] p-6 rounded-lg shadow-md">
+      <input type="text" id="nombre" placeholder="Tu nombre" class="w-full p-2 mb-4 bg-[#0f172a] border border-[#06b6d4] rounded-md text-white" required />
+      <input type="email" id="correo" placeholder="Tu correo" class="w-full p-2 mb-4 bg-[#0f172a] border border-[#06b6d4] rounded-md text-white" required />
+      <textarea id="mensaje" rows="4" placeholder="Tu mensaje" class="w-full p-2 mb-4 bg-[#0f172a] border border-[#06b6d4] rounded-md text-white" required></textarea>
+      <button type="submit" class="w-full bg-[#06b6d4] text-black font-bold p-2 rounded-md hover:bg-[#0ea5e9] transition">
+        Enviar mensaje
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1e293b] text-gray-400 text-center py-6 mt-12">
+    <p>© <span id="year"></span> NeonVerse — Portal Gamer</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
